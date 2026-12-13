@@ -1,0 +1,18 @@
+# Gate pull requests and pushes against personal data, credentials and internal identifiers.
+# Docs: https://github.com/always-day-1/publish-guard
+name: publish-guard
+
+on:
+  pull_request:
+  push:
+    branches: [$default-branch]
+
+permissions:
+  contents: read
+
+jobs:
+  publish-guard:
+    uses: always-day-1/publish-guard/.github/workflows/publish-guard-reusable.yml@v1
+    # Optional: private rules kept in a repository or organization secret.
+    # secrets:
+    #   extra_rules: ${{ secrets.PUBLISH_GUARD_RULES }}

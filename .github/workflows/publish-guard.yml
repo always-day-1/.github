@@ -1,0 +1,15 @@
+# This repository is gated by the same reusable workflow it offers as a template.
+name: publish-guard
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  publish-guard:
+    uses: always-day-1/publish-guard/.github/workflows/publish-guard-reusable.yml@v1

@@ -1,0 +1,7 @@
+{
+  "name": "publish-guard",
+  "description": "Block personal data, credentials and internal identifiers in pull requests and pushes.",
+  "iconName": "octicon shield-check",
+  "categories": ["Security", "Code Scanning"],
+  "filePatterns": [".*"]
+}
